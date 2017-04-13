@@ -15,6 +15,6 @@
 
 ## 참고
 - NAVER
- - http://www.naver.com/
+  - http://www.naver.com/
 - CSS Buttons
- - https://www.w3schools.com/css/css3_buttons.asp
+  - https://www.w3schools.com/css/css3_buttons.asp
